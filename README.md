@@ -4,10 +4,10 @@ Cambridge AuTO is a tool that splits a screenshot of questions from Cambridge GO
 
 # Libraries
 
-PIL (pip install pillow)
-base64
-io
-win32clipboard (pip install pywin32)
+- PIL (pip install pillow)
+- base64
+- io
+- win32clipboard (pip install pywin32)
 
 # Usage
 
