@@ -2,6 +2,13 @@
 
 Cambridge AuTO is a tool that splits a screenshot of questions from Cambridge GO into individual questions and copies them to the clipboard to be pasted into OneNote.
 
+# Libraries
+
+PIL (pip install pillow)
+base64
+io
+win32clipboard (pip install pywin32)
+
 # Usage
 
 - Take a screenshot of the set of questions
